@@ -2,7 +2,7 @@
 
 > 内容安全的语录库 —— 可自行部署的轻量 API 服务。
 
-CyQuote 是 [CyTime 昔时时钟](https://time.cyrene.hk) 的语录服务端，提供 Go 与 Rust 两种等价实现，单个二进制即可运行：
+CyQuote 是 [CyTime 昔时时钟](https://time.xn--8hvv1o.cn) 的语录服务端，提供 Go 与 Rust 两种等价实现，单个二进制即可运行：
 
 - 首次运行自动生成配置文件与示例语录文件（`data/quotes.jsonc`）；
 - 默认监听 `127.0.0.1:9093`，配合 Nginx / Caddy 反向代理即可对外服务；
